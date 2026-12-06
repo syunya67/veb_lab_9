@@ -1,0 +1,189 @@
+/* Базовый сброс и настройки страницы */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #e5e7eb;
+    color: #000000;
+    padding-bottom: 60px;
+}
+
+/* Шапка сайта */
+header {
+    background-color: #1e293b;
+    color: #ffffff;
+    padding: 15px 30px;
+}
+
+.header-content {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.logo {
+    height: 55px;
+    width: auto;
+    display: block;
+    border-radius: 6px;
+}
+
+.student-info h1 {
+    font-size: 1.3rem;
+    margin-bottom: 4px;
+}
+
+.student-info p {
+    font-size: 0.95rem;
+    color: #cbd5e1;
+}
+
+/* Основной блок */
+main {
+    max-width: 1200px;
+    margin: 20px auto;
+    padding: 20px 30px;
+    background-color: #f3f4f6;
+    color: #000000;
+    border-radius: 6px;
+}
+
+main h2 {
+    margin-bottom: 15px;
+}
+
+/* Двухколоночная сетка внутри main */
+.main-layout {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.left-column {
+    flex: 1;
+    min-width: 0; /* предотвращает переполнение при блочной верстке */
+}
+
+.right-column {
+    width: 340px;
+    flex-shrink: 0;
+    background-color: #ffffff;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    padding: 15px;
+}
+
+.right-column h3 {
+    margin-bottom: 12px;
+    font-size: 1.05rem;
+}
+
+.formula-box {
+    text-align: center;
+}
+
+.formula-box img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 4px;
+    display: block;
+    margin: 0 auto;
+}
+
+.formula-box figcaption {
+    margin-top: 10px;
+    font-size: 0.85rem;
+    color: #4b5563;
+}
+
+.results-container {
+    margin-bottom: 25px;
+}
+
+/* Стили для списков (типы B и C) */
+.results-container ul,
+.results-container ol {
+    margin-left: 25px;
+    line-height: 1.6;
+}
+
+/* Стили для табличной верстки (тип D) */
+.func-table {
+    border-collapse: collapse;
+    width: auto;
+    min-width: 320px;
+    background-color: #ffffff;
+}
+
+.func-table th,
+.func-table td {
+    border: 1px solid #000000;
+    padding: 6px 14px;
+    text-align: center;
+}
+
+.func-table th {
+    background-color: #d1d5db;
+}
+
+/* Стили для блочной верстки (тип E) */
+.block-item {
+    float: left;
+    border: 2px solid #ff0000;
+    margin-right: 8px;
+    margin-bottom: 8px;
+    padding: 8px 12px;
+    background-color: #ffffff;
+}
+
+.clearfix {
+    clear: both;
+}
+
+/* Блок статистики */
+.statistics {
+    border-top: 1px solid #9ca3af;
+    padding-top: 15px;
+}
+
+.statistics h3 {
+    margin-bottom: 10px;
+}
+
+.statistics ul {
+    margin-left: 20px;
+    line-height: 1.6;
+}
+
+/* Приклеенный подвал (footer) */
+footer {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 45px;
+    background-color: #0f172a;
+    color: #f8fafc;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.95rem;
+}
+
+/* Адаптация для узких экранов */
+@media (max-width: 768px) {
+    .main-layout {
+        flex-direction: column;
+    }
+
+    .right-column {
+        width: 100%;
+    }
+}
